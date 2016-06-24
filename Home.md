@@ -1,7 +1,7 @@
 # Allure Report
 
 ## Features
- * test tree view
+ * test tree view *(almost done)*
  * test retry
  * test parameters
  * test environment 
