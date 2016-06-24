@@ -1,1 +1,8 @@
-Allure Report 2
+# Allure Report
+
+## Features
+ * test tree view
+ * test retry
+ * test parameters
+ * test environment 
+ * realtime generation + server
