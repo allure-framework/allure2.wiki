@@ -6,3 +6,4 @@
  * test parameters
  * test environment 
  * realtime generation + server
+ * group info (e.g. add description to story)
