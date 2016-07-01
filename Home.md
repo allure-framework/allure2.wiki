@@ -14,7 +14,7 @@
  - [ ] Настройки [#381](https://github.com/allure-framework/allure-core/issues/381)
  - [ ] SystemInfo [#587](https://github.com/allure-framework/allure-core/issues/587)
 
-### Горячие клавишы
+### Горячие клавиши
  - [ ] Сделать навигацию по дереву
 
 ### Примеры плагинов
