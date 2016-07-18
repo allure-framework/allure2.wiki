@@ -1,8 +1,8 @@
-## Allure 2 roadmap
+# Allure 2 roadmap
 
 The second version is all about plugins and extendability. 
 
-### Test Results
+## Test Results
 
 Allure 2 supports multiply formats for test results. Also it's possible to create a plugin
 to support new formats.
@@ -10,22 +10,22 @@ to support new formats.
 - [x] Make it able to use generate a report from other test result formats.
 - [ ] Create a separate type for such plugins.
 
-#### Backward compatibility
+### Backward compatibility
 
 - [x] Ability to generate report from from `Allure 1` Model.
 
-#### Build-in support for *surefire.xml*
+### Build-in support for *surefire.xml*
 
 - [x] Basic support for surefire format. 
 - [ ] Support for retry feature.
 
-#### Allure 2 Model
+### Allure 2 Model
 
 - [x] Make a first draft for new model.
 - [ ] Basic support for new format.
 - [ ] Support all the features (test fixtures, test case multi failure, step parameters etc).
 
-### Plugins
+## Plugins
 
 Allure 2 have a lot of extensions point for now. In general you can create a widget, add a new grouping 
 or some kind of view (basically it is able to add a custom script to report index.html). Also it is possible to support other types of test results. 
@@ -39,19 +39,19 @@ or some kind of view (basically it is able to add a custom script to report inde
 - [ ] List all the extension points. 
 - [ ] 
 
-#### Widgets
+### Widgets
 
 - [ ] Default widget ordering.
 - [ ] Ability to hide some widgets.
 
-#### Tabs 
+### Tabs 
 
 - [ ] Ability to disable tabs.
 - [ ] Links between tabs.
 - [ ] Add a settings tab [#381](https://github.com/allure-framework/allure-core/issues/381).
 - [ ] Add a system info tab [#587](https://github.com/allure-framework/allure-core/issues/587).
 
-### Core Features
+## Core Features
 
 - [x] New face.
 - [x] Tree view for default tabs.
