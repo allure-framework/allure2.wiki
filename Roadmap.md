@@ -24,3 +24,40 @@ to support new formats.
 - [x] Make a first draft for new model.
 - [ ] Basic support for new format.
 - [ ] Support all the features (test fixtures, test case multi failure, step parameters etc).
+
+### Plugins
+
+Allure 2 have a lot of extensions point for now. In general you can create a widget, add a new grouping 
+or some kind of view (basically it is able to add a custom script to report index.html). Also it is possible to support other types of test results. 
+
+- [x] Java plugins API.
+- [x] JS plugins API.
+- [ ] Plugins packaging.
+- [ ] Plugins loading.
+- [ ] General plugins configuration (such as is the plugin enabled or plugin priority).
+- [ ] Extended plugins configuration (plugin-specific configuration).
+- [ ] List all the extension points. 
+- [ ] 
+
+#### Widgets
+
+- [ ] Default widget ordering.
+- [ ] Ability to hide some widgets.
+
+#### Tabs 
+
+- [ ] Ability to disable tabs.
+- [ ] Links between tabs.
+- [ ] Add a settings tab [#381](https://github.com/allure-framework/allure-core/issues/381).
+- [ ] Add a system info tab [#587](https://github.com/allure-framework/allure-core/issues/587).
+
+### Core Features
+
+- [x] New face.
+- [x] Tree view for default tabs.
+- [ ] Test Retries.
+- [ ] Support for test fixtures.
+- [ ] Multifailure.
+- [ ] Parameterized tests.
+- [ ] Parameterized steps.
+- [ ] Test Environment.
