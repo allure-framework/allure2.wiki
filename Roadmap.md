@@ -32,8 +32,8 @@ or some kind of view (basically it is able to add a custom script to report inde
 
 - [x] Java plugins API.
 - [x] JS plugins API.
-- [ ] Plugins packaging.
-- [ ] Plugins loading.
+- [x] Plugins packaging.
+- [x] Plugins loading.
 - [ ] General plugins configuration (such as is the plugin enabled or plugin priority).
 - [ ] Extended plugins configuration (plugin-specific configuration).
 - [ ] List all the extension points. 
