@@ -61,3 +61,8 @@ or some kind of view (basically it is able to add a custom script to report inde
 - [ ] Parameterized tests.
 - [ ] Parameterized steps.
 - [ ] Test Environment.
+
+## Plugins Example
+- [ ] Theme plugin
+- [ ] Custom categories plugin 
+- [ ] Custom test case view plugin
