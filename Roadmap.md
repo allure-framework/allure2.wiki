@@ -8,7 +8,7 @@ Allure 2 supports multiply formats for test results. Also it's possible to creat
 to support new formats.
 
 - [x] Make it able to use generate a report from other test result formats.
-- [ ] Create a separate type for such plugins.
+- [x] Create a separate type for such plugins.
 
 ### Backward compatibility
 
@@ -22,8 +22,8 @@ to support new formats.
 ### Allure 2 Model
 
 - [x] Make a first draft for new model.
-- [ ] Basic support for new format.
-- [ ] Support all the features (test fixtures, test case multi failure, step parameters etc).
+- [x] Basic support for new format.
+- [x] Support all the features (test fixtures, test case multi failure, step parameters etc).
 
 ## Plugins
 
@@ -37,7 +37,6 @@ or some kind of view (basically it is able to add a custom script to report inde
 - [ ] General plugins configuration (such as is the plugin enabled or plugin priority).
 - [ ] Extended plugins configuration (plugin-specific configuration).
 - [ ] List all the extension points. 
-- [ ] 
 
 ### Widgets
 
@@ -56,13 +55,13 @@ or some kind of view (basically it is able to add a custom script to report inde
 - [x] New face.
 - [x] Tree view for default tabs.
 - [ ] Test Retries.
-- [ ] Support for test fixtures.
+- [x] Support for test fixtures.
 - [ ] Multifailure.
 - [ ] Parameterized tests.
-- [ ] Parameterized steps.
+- [x] Parameterized steps.
 - [ ] Test Environment.
 
 ## Plugins Example
 - [ ] Theme plugin
-- [ ] Custom categories plugin 
+- [x] Custom categories plugin 
 - [ ] Custom test case view plugin
